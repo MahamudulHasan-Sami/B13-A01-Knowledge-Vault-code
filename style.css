@@ -64,6 +64,7 @@ nav {
     height: 674px;
     background-image: url(./assets/hero-bg.png);
     background-position: center;
+    background-repeat: no-repeat;
     background-size: cover; 
     display: flex;
     flex-direction: column;
@@ -111,4 +112,49 @@ nav {
     border: 1px solid #FFFFFF;
 }
 
+.btn-2:hover {
+    background: rgb(175, 169, 169);
+}
+
+/* knowledge part */
+
+.knowledge {
+    padding-top: 75px;
+}
+
+.knowledge-parent {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.knowledge-header p {
+    color: #627382;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    padding-bottom: 44px;
+}
+
+.knowledge-cards {
+    display: flex;
+    gap: 24px;
+}
+
+.knowledge-cards .card {
+    border: 1px solid rgb(209, 208, 208);
+    max-width: 322px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    padding: 24px;
+}
+
+.card h3{
+    font-size: 24px;
+    font-weight: 600px;
+    padding-bottom: 16px;
+}
+
+.card p {
+    color: #627382;
+}
 
